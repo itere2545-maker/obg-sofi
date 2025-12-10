@@ -9,8 +9,8 @@ const ThankYouPage: React.FC = () => {
         <svg className="wave-top" viewBox="0 0 1600 140" preserveAspectRatio="none">
           <defs>
             <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#ff2ea0" />
-              <stop offset="100%" stopColor="#F2C98C" />
+              <stop offset="0%" stopColor="#7C3AED" />
+              <stop offset="100%" stopColor="#22D3EE" />
             </linearGradient>
             <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
               <feGaussianBlur stdDeviation="8" result="blur" />
@@ -31,6 +31,22 @@ const ThankYouPage: React.FC = () => {
             </div>
             <div className="portrait">
               <CheckCircle className="portrait-icon" size={40} color="#ffffff" />
+            </div>
+          </div>
+
+          <div className="cta-entry">
+            <div className="cta-card">
+              <div className="cta-title">Accede a la Mentoría del Amor Permanente + Chat Sofía</div>
+              <div className="cta-desc">Crea tu cuenta usando el mismo email de tu compra en Hotmart. Tu acceso será liberado automáticamente.</div>
+              <div className="cta-actions">
+                <a
+                  className="cta-btn"
+                  href="https://chatsofia-puce.vercel.app/auth"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Acceso a Mentoría del Amor Permanente + Chat Sofía"
+                >Crear cuenta y acceder</a>
+              </div>
             </div>
           </div>
 

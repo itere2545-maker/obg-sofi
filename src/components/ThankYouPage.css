@@ -1,9 +1,9 @@
 :root {
-  --bg: #0E0E12;
-  --magenta: #E6007E;
-  --pink: #ff2ea0;
-  --gold: #F2C98C;
-  --white-soft: #F8F8F8;
+  --bg: #0B0F1A;
+  --magenta: #8A2BE2;
+  --pink: #7C3AED;
+  --gold: #22D3EE;
+  --white-soft: #EAF2FF;
 }
 
 .thankyou-page {
@@ -17,7 +17,7 @@
   content: "";
   position: absolute;
   inset: -10% 0 0 0;
-  background: radial-gradient(50% 40% at 50% 0%, rgba(230, 0, 126, 0.15) 0%, rgba(242, 201, 140, 0.08) 40%, transparent 70%);
+  background: radial-gradient(50% 40% at 50% 0%, rgba(124, 58, 237, 0.15) 0%, rgba(34, 211, 238, 0.08) 40%, transparent 70%);
   filter: blur(30px);
   pointer-events: none;
 }
@@ -46,15 +46,15 @@
   height: 84px;
   border-radius: 50%;
   overflow: hidden;
-  border: 2px solid rgba(242, 201, 140, 0.5);
-  box-shadow: 0 10px 30px rgba(242, 201, 140, 0.15);
+  border: 2px solid rgba(34, 211, 238, 0.5);
+  box-shadow: 0 10px 30px rgba(34, 211, 238, 0.15);
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, rgba(230, 0, 126, 0.3), rgba(242, 201, 140, 0.22));
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.3), rgba(34, 211, 238, 0.22));
 }
 
 .portrait-icon {
-  filter: drop-shadow(0 6px 16px rgba(230, 0, 126, 0.35));
+  filter: drop-shadow(0 6px 16px rgba(124, 58, 237, 0.35));
 }
 
 .ty-title {
@@ -82,7 +82,7 @@
 .ty-subtitle {
   margin-top: 16px;
   font-size: 1.15rem;
-  color: #ffcce7;
+  color: #cfe9ff;
 }
 
 .info-grid {
@@ -94,7 +94,7 @@
 
 .info-item {
   background: linear-gradient(180deg, rgba(255, 46, 160, 0.07), rgba(14, 14, 18, 0.9));
-  border: 1px solid rgba(230, 0, 126, 0.38);
+  border: 1px solid rgba(124, 58, 237, 0.38);
   border-radius: 16px;
   padding: 18px;
   display: flex;
@@ -108,8 +108,8 @@
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, rgba(230, 0, 126, 0.6), rgba(242, 201, 140, 0.6));
-  box-shadow: 0 6px 18px rgba(230, 0, 126, 0.25);
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.6), rgba(34, 211, 238, 0.6));
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.25);
 }
 
 .info-text {
@@ -125,8 +125,8 @@
 
 .support-box {
   margin-top: 10px;
-  background: linear-gradient(180deg, rgba(242, 201, 140, 0.1), rgba(14, 14, 18, 0.92));
-  border: 1px solid rgba(242, 201, 140, 0.55);
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.1), rgba(14, 14, 18, 0.92));
+  border: 1px solid rgba(34, 211, 238, 0.55);
   border-radius: 18px;
   padding: 22px;
 }
@@ -148,7 +148,7 @@
 
 .inspire-quote {
   font-size: 1.15rem;
-  color: #ffe6f3;
+  color: #e6f7ff;
 }
 
 .signature {
@@ -164,11 +164,11 @@
 
 .cta-card {
   position: relative;
-  background: linear-gradient(180deg, rgba(255, 46, 160, 0.07), rgba(14, 14, 18, 0.93));
-  border: 1px solid rgba(230, 0, 126, 0.4);
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.07), rgba(14, 14, 18, 0.93));
+  border: 1px solid rgba(124, 58, 237, 0.4);
   border-radius: 20px;
   padding: 28px;
-  box-shadow: 0 12px 36px rgba(230, 0, 126, 0.15);
+  box-shadow: 0 12px 36px rgba(124, 58, 237, 0.15);
 }
 
 .cta-card::after {
@@ -176,8 +176,8 @@
   position: absolute;
   inset: -10px;
   border-radius: 24px;
-  background: radial-gradient(30% 40% at 20% 0%, rgba(230, 0, 126, 0.12), transparent 70%),
-              radial-gradient(30% 40% at 80% 100%, rgba(242, 201, 140, 0.12), transparent 70%);
+  background: radial-gradient(30% 40% at 20% 0%, rgba(124, 58, 237, 0.12), transparent 70%),
+              radial-gradient(30% 40% at 80% 100%, rgba(34, 211, 238, 0.12), transparent 70%);
   filter: blur(20px);
   z-index: -1;
 }
@@ -190,7 +190,7 @@
 
 .cta-desc {
   margin-top: 8px;
-  color: #ffd6ea;
+  color: #d9eaff;
 }
 
 .cta-actions {
@@ -209,12 +209,12 @@
   font-size: 1.06rem;
   letter-spacing: 0.4px;
   background: linear-gradient(90deg, var(--pink), var(--gold));
-  box-shadow: 0 8px 24px rgba(230, 0, 126, 0.35);
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
 }
 
 .cta-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(230, 0, 126, 0.45);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.45);
 }
 
 @media (max-width: 900px) {
@@ -248,13 +248,13 @@
   gap: 8px;
   padding: 12px 14px;
   border-radius: 14px;
-  background: linear-gradient(180deg, rgba(255, 46, 160, 0.07), rgba(14, 14, 18, 0.92));
-  border: 1px solid rgba(230, 0, 126, 0.35);
-  color: #ffe6f3;
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.07), rgba(14, 14, 18, 0.92));
+  border: 1px solid rgba(124, 58, 237, 0.35);
+  color: #e6f7ff;
 }
 
 .support-link:hover {
-  border-color: rgba(230, 0, 126, 0.6);
+  border-color: rgba(124, 58, 237, 0.6);
 }
 
 @media (max-width: 720px) {
